@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+
+<body>
+    <br><br>
+    <center>
+        <h3>Registration</h3>
+        <form action="../Submit.html" method="get">
+            <label>Name: </label>
+            <input type="text" placeholder="Enter your name" required><br><br>
+            <label>email: </label>
+            <input type="email" placeholder="Enter email" required><br><br>
+            <label>Phone: </label>
+            <input type="number" placeholder="Enter contact number" required><br><br>
+            <label>Password: </label>
+            <input type="password" placeholder="Enter password" maxlength="10" minlength="6"><br><br>
+            <label>Gender: </label><br>
+            <label>Male: </label>
+            <input type="radio" name="gender">
+            <label>Female: </label>
+            <input type="radio" name="gender"><br><br>
+            <label>Select Course: </label>
+            <select>
+                <option name="stack" value="" disabled selected>--- Select One ---</option>
+                <option name="stack" value="">HTML</option>
+                <option name="stack"  value="">CSS</option>
+                <option name="stack"  value="">JavaScript</option>
+                <option name="stack"  value="">Core Java</option>
+            </select>
+            <br><br>
+            <input type="submit" value="SignIn">&nbsp;
+            <!-- <input type="submit" value="SignUp"> -->
+
+            <!-- Fieldset -->
+            <fieldset>
+                <legend><label>Name: </label>
+                    <input type="text" placeholder="Enter your name" required><br><br>
+                    <label>email: </label>
+                    <input type="email" placeholder="Enter email" required><br><br>
+                    <label>Phone: </label>
+                    <input type="number" placeholder="Enter contact number" required><br><br>
+                    <label>Password: </label>
+                    <input type="password" placeholder="Enter password" maxlength="10" minlength="6"><br><br>
+                    <label>Gender: </label><br>
+                    <label>Male: </label>
+                    <input type="radio" name="gender">
+                    <label>Female: </label>
+                    <input type="radio" name="gender"><br><br>
+                    <label>Select Course: </label>
+                    <select>
+                        <option name="stack" value="" disabled selected>--- Select One ---</option>
+                        <option name="stack" value="">HTML</option>
+                        <option name="stack"  value="">CSS</option>
+                        <option name="stack"  value="">JavaScript</option>
+                        <option name="stack"  value="">Core Java</option>
+                    </select></legend>
+            </fieldset>
+</body>
+
+</html>
